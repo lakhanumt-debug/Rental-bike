@@ -1,0 +1,974 @@
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  transition: transform var(--transition), box-shadow var(--transition), background var(--transition), border-color var(--transition), color var(--transition);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.62;
+  transform: none;
+}
+
+.btn-primary {
+  color: var(--color-white);
+  background: var(--gradient-primary);
+  box-shadow: 0 18px 36px rgba(15, 23, 42, 0.22);
+}
+
+.btn-primary:hover {
+  box-shadow: 0 24px 48px rgba(15, 23, 42, 0.28);
+}
+
+.btn-secondary {
+  color: var(--color-white);
+  background: var(--gradient-blue);
+  box-shadow: var(--shadow-blue);
+}
+
+.btn-outline {
+  color: var(--color-primary);
+  background: rgba(255, 255, 255, 0.72);
+  border-color: rgba(226, 232, 240, 0.95);
+}
+
+.btn-outline:hover {
+  background: var(--color-white);
+  border-color: rgba(37, 99, 235, 0.4);
+}
+
+.btn-ghost {
+  color: var(--color-primary);
+  background: transparent;
+}
+
+.btn-sm {
+  min-height: 40px;
+  padding: 0 16px;
+  font-size: 0.88rem;
+}
+
+.btn-md {
+  padding: 0 22px;
+  font-size: 0.95rem;
+}
+
+.btn-lg {
+  min-height: 56px;
+  padding: 0 28px;
+  font-size: 1rem;
+}
+
+.buttonGroup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.eyebrow {
+  margin-bottom: 14px;
+  color: var(--color-secondary);
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.eyebrowLight {
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.sectionHeader {
+  max-width: 790px;
+  margin: 0 auto 54px;
+  text-align: center;
+}
+
+.sectionHeader-left {
+  margin-inline: 0;
+  text-align: left;
+}
+
+.sectionHeader h2 {
+  max-width: 860px;
+  margin-inline: auto;
+}
+
+.sectionHeader-left h2 {
+  margin-inline: 0;
+}
+
+.sectionHeader p:not(.eyebrow) {
+  max-width: 640px;
+  margin: 18px auto 0;
+  font-size: 1.06rem;
+}
+
+.sectionHeader-left p:not(.eyebrow) {
+  margin-inline: 0;
+}
+
+.animatedCounter {
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+}
+
+.bikeGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.bikeGridThree {
+  max-width: 1000px;
+  margin-inline: auto;
+}
+
+.bikeCard {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--color-white);
+  border: 1px solid rgba(226, 232, 240, 0.88);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.bikeCard:hover {
+  transform: translateY(-8px);
+  border-color: rgba(37, 99, 235, 0.24);
+  box-shadow: var(--shadow-card);
+}
+
+.bikeCardMedia {
+  position: relative;
+  display: block;
+  height: 238px;
+  overflow: hidden;
+  background: #dbe5f0;
+}
+
+.bikeCardMedia img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 600ms ease;
+}
+
+.bikeCard:hover .bikeCardMedia img {
+  transform: scale(1.06);
+}
+
+.bikeCardBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 18px;
+  padding: 22px;
+}
+
+.bikeCardTopline,
+.bikeCardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.bikeCardTopline span:first-child {
+  color: var(--color-secondary);
+  font-size: 0.76rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.rating,
+.detailRating {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-accent);
+  font-weight: 900;
+}
+
+.rating svg,
+.detailRating svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+.bikeSpecs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  color: var(--color-muted);
+  font-size: 0.86rem;
+}
+
+.bikeSpecs span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.bikeSpecs svg {
+  width: 16px;
+  height: 16px;
+  color: var(--color-secondary);
+  flex: 0 0 auto;
+}
+
+.priceLabel {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--color-muted);
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.bikeCardFooter strong {
+  color: var(--color-primary);
+  font-size: 1.18rem;
+}
+
+.bikeCardActions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.featuredBikeSwiper,
+.testimonialSwiper {
+  padding: 10px 4px 58px;
+}
+
+.swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background: #94a3b8;
+  opacity: 0.45;
+}
+
+.swiper-pagination-bullet-active {
+  width: 28px;
+  border-radius: 999px;
+  background: var(--color-secondary);
+  opacity: 1;
+}
+
+.accordion {
+  display: grid;
+  gap: 14px;
+}
+
+.accordionItem {
+  overflow: hidden;
+  background: var(--color-white);
+  border: 1px solid rgba(226, 232, 240, 0.86);
+  border-radius: 20px;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.06);
+}
+
+.accordionButton {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 22px 24px;
+  color: var(--color-primary);
+  background: transparent;
+  text-align: left;
+  font-weight: 900;
+}
+
+.accordionIcon {
+  width: 20px;
+  height: 20px;
+  color: var(--color-secondary);
+  transition: transform var(--transition);
+  flex: 0 0 auto;
+}
+
+.accordionIcon.isOpen {
+  transform: rotate(180deg);
+}
+
+.accordionPanel {
+  overflow: hidden;
+}
+
+.accordionPanel p {
+  padding: 0 24px 24px;
+}
+
+.masonryGallery {
+  column-count: 3;
+  column-gap: 22px;
+}
+
+.galleryTile {
+  position: relative;
+  width: 100%;
+  display: block;
+  overflow: hidden;
+  margin: 0 0 22px;
+  padding: 0;
+  background: #dbeafe;
+  border-radius: 24px;
+  box-shadow: var(--shadow-soft);
+  break-inside: avoid;
+}
+
+.galleryTile img {
+  width: 100%;
+  min-height: 250px;
+  object-fit: cover;
+  transition: transform 700ms ease;
+}
+
+.galleryTile:nth-child(3n + 2) img {
+  min-height: 340px;
+}
+
+.galleryTile:hover img {
+  transform: scale(1.06);
+}
+
+.galleryTile span {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  padding: 13px 14px;
+  color: var(--color-white);
+  background: rgba(15, 23, 42, 0.62);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  backdrop-filter: blur(14px);
+  font-weight: 800;
+  text-align: left;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(8, 17, 31, 0.78);
+  backdrop-filter: blur(14px);
+}
+
+.lightboxPanel {
+  position: relative;
+  width: min(980px, 100%);
+  overflow: hidden;
+  background: var(--color-white);
+  border-radius: 28px;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.35);
+}
+
+.lightboxPanel img {
+  width: 100%;
+  max-height: 72vh;
+  object-fit: cover;
+}
+
+.lightboxPanel p {
+  padding: 18px 22px 22px;
+  color: var(--color-primary);
+  font-weight: 800;
+}
+
+.lightboxClose {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  color: var(--color-primary);
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 999px;
+  box-shadow: var(--shadow-soft);
+  z-index: 2;
+}
+
+.mapFrame {
+  overflow: hidden;
+  min-height: 480px;
+  background: var(--color-light-gray);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 28px;
+  box-shadow: var(--shadow-soft);
+}
+
+.mapFrame iframe {
+  width: 100%;
+  height: 480px;
+  border: 0;
+}
+
+.bookingForm {
+  padding: 30px;
+  background: var(--color-white);
+  border: 1px solid rgba(226, 232, 240, 0.88);
+  border-radius: 28px;
+  box-shadow: var(--shadow-soft);
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.bookingForm label,
+.newsletter label {
+  color: var(--color-primary);
+}
+
+.bookingForm label {
+  display: grid;
+  gap: 8px;
+  font-size: 0.88rem;
+  font-weight: 900;
+}
+
+.bookingForm input,
+.bookingForm select,
+.bookingForm textarea {
+  width: 100%;
+  padding: 14px 15px;
+  color: var(--color-primary);
+  background: var(--color-background);
+  border: 1px solid rgba(203, 213, 225, 0.9);
+  border-radius: 16px;
+  outline: 0;
+  transition: border-color var(--transition), box-shadow var(--transition), background var(--transition);
+}
+
+.bookingForm textarea {
+  resize: vertical;
+}
+
+.bookingForm input:focus,
+.bookingForm select:focus,
+.bookingForm textarea:focus {
+  background: var(--color-white);
+  border-color: rgba(37, 99, 235, 0.55);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.formWide {
+  grid-column: 1 / -1;
+}
+
+.formFooter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.formSuccess,
+.formError {
+  font-weight: 800;
+}
+
+.formSuccess {
+  color: var(--color-success);
+}
+
+.formError {
+  color: #dc2626;
+}
+
+.checkList {
+  display: grid;
+  gap: 12px;
+}
+
+.checkList li {
+  display: flex;
+  gap: 10px;
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+.checkList svg {
+  width: 20px;
+  height: 20px;
+  color: var(--color-success);
+  flex: 0 0 auto;
+}
+
+/* Fleet showcase tabs and category pills */
+.fleetShowcase {
+  margin-top: 6px;
+}
+
+.fleetTabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 34px;
+}
+
+.fleetTabs button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 28px;
+  color: var(--color-primary);
+  background: var(--color-white);
+  border: 1px solid rgba(226, 232, 240, 0.92);
+  border-radius: 999px;
+  font-weight: 900;
+  transition: background var(--transition), color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.fleetTabs button svg {
+  width: 18px;
+  height: 18px;
+}
+
+.fleetTabs button:hover {
+  transform: translateY(-2px);
+}
+
+.fleetTabs button.isActive {
+  color: var(--color-white);
+  background: var(--gradient-primary);
+  border-color: transparent;
+  box-shadow: 0 18px 36px rgba(15, 23, 42, 0.22);
+}
+
+.fleetPills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 42px;
+}
+
+.fleetPills a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  color: var(--color-primary);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(226, 232, 240, 0.92);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 900;
+  transition: background var(--transition), color var(--transition), transform var(--transition);
+}
+
+.fleetPills a:hover {
+  color: var(--color-white);
+  background: var(--color-secondary);
+  transform: translateY(-2px);
+}
+
+.fleetPills svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Booking form vehicle type toggle */
+.vehicleTypeToggle {
+  display: flex;
+  gap: 8px;
+  width: fit-content;
+  padding: 6px;
+  margin-bottom: 24px;
+  background: var(--color-background);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 999px;
+}
+
+.vehicleTypeToggle button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  color: var(--color-muted);
+  background: transparent;
+  border-radius: 999px;
+  font-weight: 900;
+  transition: color var(--transition), background var(--transition), box-shadow var(--transition);
+}
+
+.vehicleTypeToggle button svg {
+  width: 17px;
+  height: 17px;
+}
+
+.vehicleTypeToggle button.isActive {
+  color: var(--color-white);
+  background: var(--gradient-blue);
+  box-shadow: var(--shadow-blue);
+}
+
+/* Footer fleet column */
+.footerFleet {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.footerFleet div {
+  display: grid;
+  align-content: start;
+  gap: 9px;
+}
+
+.footerFleet strong {
+  color: var(--color-accent);
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* Kilometer pricing control */
+.kmControlCard {
+  max-width: 760px;
+  margin: 0 auto 26px;
+  padding: 26px 28px;
+  background: var(--gradient-primary);
+  border-radius: 26px;
+  box-shadow: var(--shadow-card);
+  color: var(--color-white);
+}
+
+.kmControlHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.kmControlTitle {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.kmControlTitle svg {
+  width: 30px;
+  height: 30px;
+  color: var(--color-accent);
+  flex: 0 0 auto;
+}
+
+.kmControlTitle strong,
+.kmControlTitle span {
+  display: block;
+}
+
+.kmControlTitle strong {
+  color: var(--color-white);
+  font-size: 1.05rem;
+}
+
+.kmControlTitle span {
+  color: rgba(255, 255, 255, 0.66);
+  font-size: 0.86rem;
+}
+
+.kmControlValue {
+  padding: 10px 16px;
+  color: var(--color-primary);
+  background: var(--color-white);
+  border-radius: 999px;
+  font-weight: 900;
+  white-space: nowrap;
+  box-shadow: var(--shadow-soft);
+}
+
+.kmControlScale {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+/* Range sliders */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.22);
+  outline: none;
+  cursor: pointer;
+}
+
+.kmControlCard input[type="range"] {
+  background: rgba(255, 255, 255, 0.26);
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: var(--color-secondary);
+  border: 4px solid var(--color-white);
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.4);
+  transition: transform var(--transition);
+}
+
+.kmControlCard input[type="range"]::-webkit-slider-thumb {
+  background: var(--color-accent);
+  border-color: var(--color-white);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: var(--color-secondary);
+  border: 4px solid var(--color-white);
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.4);
+  transition: transform var(--transition);
+}
+
+.kmControlCard input[type="range"]::-moz-range-thumb {
+  background: var(--color-accent);
+  border-color: var(--color-white);
+}
+
+/* Fleet filter panel */
+.fleetFilters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+  padding: 26px;
+  margin-bottom: 22px;
+  background: var(--color-white);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 26px;
+  box-shadow: var(--shadow-soft);
+}
+
+.filterGroup {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+.filterLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--color-muted);
+  font-size: 0.74rem;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.filterLabel svg {
+  width: 15px;
+  height: 15px;
+  color: var(--color-secondary);
+}
+
+.rangeRow {
+  display: grid;
+  gap: 12px;
+}
+
+.rangeRow input[type="range"] {
+  background: var(--color-light-gray);
+}
+
+.rangeValues {
+  color: var(--color-primary);
+  font-weight: 900;
+}
+
+.chipRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  padding: 9px 14px;
+  color: var(--color-primary);
+  background: var(--color-background);
+  border: 1px solid rgba(203, 213, 225, 0.85);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  transition: background var(--transition), color var(--transition), border-color var(--transition), transform var(--transition);
+}
+
+.chip:hover {
+  transform: translateY(-2px);
+  border-color: rgba(37, 99, 235, 0.4);
+}
+
+.chip.isActive {
+  color: var(--color-white);
+  background: var(--color-secondary);
+  border-color: var(--color-secondary);
+  box-shadow: var(--shadow-blue);
+}
+
+.chipRowWide {
+  min-width: 200px;
+}
+
+.sortSelect {
+  width: 100%;
+  padding: 13px 14px;
+  color: var(--color-primary);
+  background: var(--color-background);
+  border: 1px solid rgba(203, 213, 225, 0.85);
+  border-radius: 16px;
+  font-weight: 800;
+  outline: 0;
+  cursor: pointer;
+}
+
+.sortSelect:focus {
+  border-color: rgba(37, 99, 235, 0.55);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.filterSummary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 24px;
+  color: var(--color-muted);
+  font-weight: 800;
+}
+
+.filterSummary button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 14px;
+  color: var(--color-secondary);
+  background: var(--color-soft-blue);
+  border-radius: 999px;
+  font-weight: 900;
+  transition: background var(--transition), color var(--transition);
+}
+
+.filterSummary button:hover {
+  color: var(--color-white);
+  background: var(--color-secondary);
+}
+
+.filterSummary svg {
+  width: 15px;
+  height: 15px;
+}
+
+.emptyState {
+  padding: 60px 24px;
+  text-align: center;
+  background: var(--color-white);
+  border: 1px dashed rgba(148, 163, 184, 0.6);
+  border-radius: 26px;
+}
+
+.emptyState h3 {
+  margin-bottom: 10px;
+}
+
+.emptyState p {
+  margin-bottom: 22px;
+}
+
+/* Price notes on vehicle cards */
+.kmNote {
+  display: block;
+  margin-top: 4px;
+  color: var(--color-muted);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+/* Detail page km pricing */
+.detailKmRow {
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+  margin: 20px 0 0;
+  background: var(--color-background);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 18px;
+}
+
+.detailKmTopline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.detailKmTopline span {
+  color: var(--color-muted);
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.detailKmTopline strong {
+  color: var(--color-primary);
+  font-size: 1.05rem;
+}
+
+.detailKmRow input[type="range"] {
+  background: var(--color-light-gray);
+}
+
+.kmBreakdown {
+  color: var(--color-muted);
+  font-size: 0.84rem;
+  font-weight: 700;
+}

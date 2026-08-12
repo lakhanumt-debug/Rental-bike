@@ -1,0 +1,289 @@
+@media (max-width: 1180px) {
+  .desktopNav {
+    gap: 0;
+  }
+
+  .navLink {
+    padding-inline: 10px;
+  }
+
+  .packageGrid,
+  .contactGrid,
+  .achievementGrid,
+  .statsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bikeGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footerGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .processTimeline{
+    grid-template-columns: repeat(4,1fr);
+  }
+}
+@media (max-width: 980px) {
+  .desktopNav,
+  .navBookButton {
+    display: none;
+  }
+
+  .mobileToggle {
+    display: grid;
+  }
+
+  .splitSection,
+  .splitSectionNarrow,
+  .detailGrid,
+  .teamGrid,
+  .bookingLayout {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+
+  .bookingAside {
+    position: static;
+  }
+
+  .destinationGrid,
+  .featureGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .detailMedia img,
+  .teamImage img {
+    min-height: 420px;
+  }
+
+  .footerBottom {
+    flex-wrap: wrap;
+  }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  .processTimeline{
+    grid-template-columns: repeat(3,1fr);
+  }
+}
+@media (max-width: 760px) {
+  .container {
+    width: min(100% - 28px, var(--container));
+  }
+
+  .section {
+    padding: 78px 0;
+  }
+
+  .heroSection {
+    min-height: 94vh;
+  }
+
+  .heroContent {
+    padding-top: 120px;
+  }
+
+  .heroShade {
+    background: linear-gradient(180deg, rgba(8, 17, 31, 0.84), rgba(8, 17, 31, 0.68));
+  }
+
+  .heroStats {
+    gap: 22px;
+  }
+
+  .trustedInner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .trustedInner div {
+    justify-content: flex-start;
+  }
+
+  .sectionHeader {
+    margin-bottom: 38px;
+  }
+
+  .packageGrid,
+  .bikeGrid,
+  .missionGrid,
+  .achievementGrid,
+  .contactGrid,
+  .statsGrid,
+  .formGrid,
+  .detailSpecGrid,
+  .specList {
+    grid-template-columns: 1fr;
+  }
+
+  .statBlock {
+    border-right: 0;
+    border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+  }
+
+  .statBlock:last-child {
+    border-bottom: 0;
+  }
+
+  .masonryGallery {
+    column-count: 2;
+    column-gap: 16px;
+  }
+
+  .galleryTile {
+    margin-bottom: 16px;
+  }
+
+  .galleryTile img,
+  .galleryTile:nth-child(3n + 2) img {
+    min-height: 220px;
+  }
+
+  .footerGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .pageHero {
+    min-height: 52vh;
+    padding: 130px 0 62px;
+  }
+
+  .bookingForm {
+    padding: 22px;
+  }
+}
+@media (min-width: 560px) and (max-width: 768px) {
+  .processTimeline{
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+@media (max-width: 560px) {
+  h1 {
+    font-size: clamp(3.15rem, 16vw, 4.9rem);
+  }
+
+  h2 {
+    font-size: clamp(2rem, 11vw, 3.1rem);
+  }
+
+  .navbar {
+    padding: 12px 0;
+  }
+
+  .brand span:last-child {
+    display: none;
+  }
+
+  .mobileMenu {
+    top: 66px;
+  }
+
+  .buttonGroup,
+  .formFooter {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .buttonGroup .btn,
+  .formFooter .btn {
+    width: 100%;
+  }
+
+  .heroStats {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .bikeCardFooter {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .bikeCardActions,
+  .bikeCardActions .btn {
+    width: 100%;
+  }
+
+  .masonryGallery {
+    column-count: 1;
+  }
+
+  .footerGrid,
+  .footerBottom {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter div {
+    max-width: none;
+  }
+
+  .processTimeline {
+    grid-template-columns: repeat(7, 78vw);
+  }
+
+  .destinationPanel {
+    min-height: 340px;
+  }
+
+  .vehicleTypeToggle {
+    width: 100%;
+  }
+
+  .vehicleTypeToggle button {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .fleetTabs {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .fleetTabs button {
+    justify-content: center;
+  }
+
+  .footerFleet {
+    grid-template-columns: 1fr;
+  }
+
+  .kmControlHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .kmControlValue {
+    align-self: stretch;
+    text-align: center;
+  }
+
+  .fleetFilters {
+    padding: 20px;
+  }
+
+  .filterSummary {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 320px) and (max-width: 560px) {
+  .processTimeline{
+    grid-template-columns: repeat(1,1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
